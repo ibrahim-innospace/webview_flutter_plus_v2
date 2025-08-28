@@ -1,7 +1,7 @@
-# webview_flutter_plus
+# webview_flutter_plus_v2
 
 # Contents
-- [webview\_flutter\_plus](#webview_flutter_plus)
+- [webview\_flutter\_plus](#webview_flutter_plus_v2)
 - [Contents](#contents)
 - [About](#about)
 - [Features](#features)
@@ -12,7 +12,7 @@
     - [Please check `example/lib/main.dart`](#please-check-examplelibmaindart)
 
 # About
-webview_flutter_plus is an extension of [webview_flutter](https://pub.dartlang.org/packages/webview_flutter). This package helps to load Local HTML, CSS and Javascript content from Assets or Strings via a local server. This inherits all features of webview_flutter with minor API changes in `WebViewController`.
+webview_flutter_plus_v2 is an extension of [webview_flutter](https://pub.dartlang.org/packages/webview_flutter). This package helps to load Local HTML, CSS and Javascript content from Assets or Strings via a local server. This inherits all features of webview_flutter with minor API changes in `WebViewController`.
 
 Do check [**flutter_tex**](https://pub.dartlang.org/packages/flutter_tex) an implementation of this package.
 
@@ -25,7 +25,7 @@ Do check [**flutter_tex**](https://pub.dartlang.org/packages/flutter_tex) an imp
 
 ```yaml
 dependencies:
-  webview_flutter_plus: ^0.4.19
+  webview_flutter_plus_v2: ^0.4.19
 ```
 
 **2:** You can install packages from the command line:
@@ -64,11 +64,11 @@ Add following code in your `<project-directory>/ios/Runner/Info.plist`
 **4:** Now in your Dart code, you can use:
 
 ```dart
-import 'package:webview_flutter_plus/webview_flutter_plus.dart'; 
+import 'package:webview_flutter_plus_v2/webview_flutter_plus_v2.dart'; 
 ```
 
 **5:** Now you can use WebViewPlus as a widget:
 
 # Example
 
-### Please check [`example/lib/main.dart`](https://github.com/Shahxad-Akram/webview_flutter_plus/blob/master/example/lib/main.dart)
+### Please check [`example/lib/main.dart`](https://github.com/Shahxad-Akram/webview_flutter_plus_v2/blob/master/example/lib/main.dart)

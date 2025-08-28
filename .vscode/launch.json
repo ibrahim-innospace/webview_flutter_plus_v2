@@ -5,18 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "webview_flutter_plus",
+            "name": "webview_flutter_plus_v2",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "webview_flutter_plus (profile mode)",
+            "name": "webview_flutter_plus_v2 (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "webview_flutter_plus (release mode)",
+            "name": "webview_flutter_plus_v2 (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

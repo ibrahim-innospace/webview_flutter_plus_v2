@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/shahzad/Projects/Public/webview_flutter_plus/example/android/app/.cxx/RelWithDebInfo/734w3t5b/x86/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/shahzad/Projects/Public/webview_flutter_plus_v2/example/android/app/.cxx/RelWithDebInfo/734w3t5b/x86/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:webview_flutter_plus/webview_flutter_plus.dart';
+import 'package:webview_flutter_plus_v2/webview_flutter_plus_v2.dart';
 
 LocalhostServer localhostServer = LocalhostServer();
 
@@ -28,11 +28,11 @@ class MainPage extends StatefulWidget {
 }
 
 class _MainPageState extends State<MainPage> {
-  late WebViewControllerPlus _controler;
+  late WebViewControllerPlusV2 _controler;
 
   @override
   void initState() {
-    _controler = WebViewControllerPlus()
+    _controler = WebViewControllerPlusV2()
       ..setNavigationDelegate(
         NavigationDelegate(
           onPageFinished: (url) async {
@@ -61,7 +61,7 @@ class _MainPageState extends State<MainPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('webview_flutter_plus Example'),
+        title: const Text('webview_flutter_plus_v2 Example'),
       ),
       body: ListView(
         children: [

@@ -194,13 +194,13 @@
       "languageVersion": "3.5"
     },
     {
-      "name": "webview_flutter_plus",
+      "name": "webview_flutter_plus_v2",
       "rootUri": "../",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     }
   ],
-  "generated": "2025-08-28T06:04:43.864418Z",
+  "generated": "2025-08-28T06:14:42.258884Z",
   "generator": "pub",
   "generatorVersion": "3.6.2",
   "flutterRoot": "file:///Users/ibrahimlokman/Downloads/flutter",

@@ -4,8 +4,8 @@ import 'dart:async';
 
 import 'package:flutter/services.dart';
 
-class WebViewControllerPlus extends WebViewController {
-  WebViewControllerPlus({
+class WebViewControllerPlusV2 extends WebViewController {
+  WebViewControllerPlusV2({
     super.onPermissionRequest,
   });
 

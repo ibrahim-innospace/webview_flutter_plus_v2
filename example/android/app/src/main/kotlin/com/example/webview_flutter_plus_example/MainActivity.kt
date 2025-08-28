@@ -1,4 +1,4 @@
-package com.example.webview_flutter_plus_example
+package com.example.webview_flutter_plus_v2_example
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,4 +1,4 @@
-# webview_flutter_plus_example
+# webview_flutter_plus_v2_example
 
 A new Flutter project.
 

@@ -240,7 +240,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.13.0"
-  webview_flutter_plus:
+  webview_flutter_plus_v2:
     dependency: "direct main"
     description:
       path: ".."

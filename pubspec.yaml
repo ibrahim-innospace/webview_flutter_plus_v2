@@ -1,9 +1,9 @@
-name: webview_flutter_plus
+name: webview_flutter_plus_v2
 description: An extension of webview_flutter to load local HTML,CSS and Javascript from Assets or Strings and much more.
 
 version: 0.4.19
 
-homepage: https://github.com/Shahxad-Akram/webview_flutter_plus
+homepage: https://github.com/Shahxad-Akram/webview_flutter_plus_v2
 
 environment:
   sdk: '>=3.2.3 <4.0.0'
